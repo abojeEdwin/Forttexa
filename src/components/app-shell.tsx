@@ -115,7 +115,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       >
         Skip to main content
       </a>
-
+      
       <AppWorkspaceBackground />
 
       <aside className="glass-sidebar fixed inset-y-0 left-0 z-40 hidden w-[220px] flex-col lg:flex">
