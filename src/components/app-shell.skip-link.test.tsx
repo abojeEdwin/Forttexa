@@ -1,5 +1,6 @@
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
+import type { ComponentProps } from "react";
 import { AppShell } from "./app-shell";
 
 // Mock Next.js navigation
@@ -14,7 +15,7 @@ jest.mock("next/navigation", () => ({
 // Mock Next.js Image
 jest.mock("next/image", () => ({
   __esModule: true,
-  default: (props: any) => {
+  default: (props: ComponentProps<"img"> & { priority?: boolean }) => {
     // eslint-disable-next-line @next/next/no-img-element, jsx-a11y/alt-text
     return <img {...props} />;
   },
